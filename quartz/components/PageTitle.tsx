@@ -9,7 +9,7 @@ const PageTitle: QuartzComponent = ({ fileData, cfg, displayClass }: QuartzCompo
   return (
    <h2 class={classNames(displayClass, "page-title")}>
   <a href={baseDir}>
-    <img src="/_etc/lx2_logo.png" alt={title} height="33" />
+    <img src="/_etc/korea.png" alt={title} height="60" />
   </a>
 </h2>
   )

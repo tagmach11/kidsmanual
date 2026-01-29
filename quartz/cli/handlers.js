@@ -389,6 +389,10 @@ export async function handleBuild(argv) {
               headers: [{ key: "Content-Disposition", value: "inline" }],
             },
             {
+              source: "**/*.pdf",
+              headers: [{ key: "Content-Type", value: "application/pdf" }],
+            },
+            {
               source: "**/*.webp",
               headers: [{ key: "Content-Type", value: "image/webp" }],
             },

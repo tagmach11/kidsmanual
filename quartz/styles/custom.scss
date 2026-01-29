@@ -392,7 +392,7 @@
   width: 100%;
   display: grid;
   align-items: center;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: 1fr;
   column-gap: clamp(20px, 5vw, 48px);
 }
 
@@ -411,7 +411,7 @@
 
 .lx2-hero__title {
   margin: 0 0 .25em;
-  font-size: clamp(32px, 4.4vw, 60px);
+  font-size: clamp(32px, 3.8vw, 56px);
   line-height: 1.05;
   letter-spacing: -.02em;
 }
@@ -566,13 +566,13 @@
 
 /* 좌/우 칼럼 간격과 비율도 한 단계 줄이기 */
 .lx2-hero__inner {
-  grid-template-columns: 1.1fr 0.9fr;     /* 왼쪽(텍스트) 조금 더 넓게 */
+  grid-template-columns: 1fr;     /* 단일 컬럼 */
   column-gap: clamp(16px, 3.5vw, 32px);   /* 5vw → 3.5vw */
 }
 
 /* 제목: 기본 크기는 약간 줄이고, LX2만 한 줄 아래로 더 크게 */
 .lx2-hero__title {
-  font-size: clamp(28px, 3.9vw, 54px);    /* 전체 타이틀 살짝 축소 */
+  font-size: clamp(32px, 3.8vw, 56px);    /* 전체 타이틀 크게 */
   line-height: 1.05;
   margin: 0 0 .3em 0;
   letter-spacing: -0.02em;
@@ -638,13 +638,13 @@
  
 /* 칼럼 간격/비율도 살짝 더 줄임 */
 .lx2-hero__inner{
-  grid-template-columns: 1.08fr 0.92fr;
+  grid-template-columns: 1fr;
   column-gap: clamp(14px, 3vw, 28px);
 }
  
 /* 2) 제목: 'LX 2'를 다음 줄로 + 약간 더 크게 */
 .lx2-hero__title{
-  font-size: clamp(26px, 3.7vw, 52px); /* 본문 타이틀은 살짝 축소 */
+  font-size: clamp(32px, 3.8vw, 56px); /* 본문 타이틀 크게 */
   line-height: 1.06;
   margin: 0 0 .28em 0;
 }
@@ -698,7 +698,7 @@
 }
  
 .lx2-hero__inner{
-  grid-template-columns: 1.06fr 0.94fr;   /* 우측 카드 폭 살짝 축소 */
+  grid-template-columns: 1fr;   /* 단일 컬럼 */
   column-gap: clamp(14px, 2.6vw, 26px);   /* 칼럼 간격도 한 단계 더 줄임 */
 }
  
@@ -749,10 +749,10 @@
  
 /* === PATCH v5: Hero 폭 787px 고정 + 아이콘 살짝 축소 === */
  
-/* 1) 히어로 전체 폭을 787px로 고정(데스크탑), 중앙 정렬 */
+/* 1) 히어로 전체 폭을 850px로 고정(데스크탑), 중앙 정렬 */
 .lx2-hero{
-  --wrap-fixed: 787px;
-  width: min(100%, var(--wrap-fixed)) !important; /* 787px 목표, 좁아지면 100% */
+  --wrap-fixed: 850px;
+  width: min(100%, var(--wrap-fixed)) !important; /* 850px 목표, 좁아지면 100% */
   margin-inline: auto !important;                 /* 정확히 가운데 */
 }
  
@@ -776,7 +776,7 @@
   }
   
   .lx2-hero__title {
-    font-size: clamp(24px, 5vw, 36px);
+    font-size: clamp(32px, 6vw, 48px);
     text-align: center;
     margin-bottom: 0.5em;
   }
@@ -806,7 +806,7 @@
   /* PDF 버튼을 카드 아래로 이동 */
   .lx2-pdf-card {
     position: static !important; /* 절대 위치 해제 */
-    margin: 20px auto 0 auto; /* 상단 마진 추가, 중앙 정렬 */
+    margin: 10px auto 0 auto; /* 상단 마진 추가, 중앙 정렬 */
     display: flex;
     justify-content: center;
     width: 100%;
@@ -849,7 +849,7 @@
   }
   
   .lx2-pdf-card {
-    margin-top: 25px; /* 카드와 더 많은 간격 */
+    margin-top: 10px; /* 카드와 더 많은 간격 */
   }
 }
 
@@ -862,7 +862,7 @@
   }
   
   .lx2-hero__title {
-    font-size: clamp(20px, 6vw, 28px);
+    font-size: clamp(28px, 7vw, 40px);
   }
   
   .lx2-hero__desc {
@@ -907,7 +907,7 @@
   }
   
   .lx2-pdf-card {
-    margin-top: 30px; /* 카드와 더 많은 간격 */
+    margin-top: 10px; /* 카드와 더 많은 간격 */
   }
   
   .lx2-pdf-card .pdf-link {
